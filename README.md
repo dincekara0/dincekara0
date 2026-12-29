@@ -4,7 +4,7 @@
 
 Kurumlara Yapay Zekayı öğretmiyorum. Yapay Zeka ile iş yapmayı öğretiyorum.
 
-8.966+ kişiye eğitim verdim, 105+ kurumla çalıştım. Öncesinde 25+ yıl kurumsal teknoloji ve danışmanlıkta çalıştım. Matematik mezunuyum; "tahminle değil, ölçümle başla" cümlesi oradan geliyor.
+10.000+ kişiye eğitim verdim, 120+ kurumla çalıştım. Öncesinde 25+ yıl kurumsal teknoloji ve danışmanlıkta çalıştım. Matematik mezunuyum; "tahminle değil, ölçümle başla" cümlesi oradan geliyor.
 
 ## Burada ne var
 
